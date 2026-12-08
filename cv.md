@@ -110,6 +110,10 @@ General Surgery Resident (PGY-5) at Geisinger Northeast with research experience
 
 11. Guo H, Garcia-Vedrenne AE, Isserlin R, Lugowski A, **Morada A**, Sun A, Miao Y, Kuzmanov U, Wan C, Ma H, Foltz K, Emili A. Phosphoproteomic network analysis in the sea urchin *Strongylocentrotus purpuratus* reveals new candidates in egg activation. *Proteomics*. 2015;15(23-24):4080-4095. PMID: 26227301. \[[Full Text](https://doi.org/10.1002/pmic.201500159)\] \[[PubMed](https://pubmed.ncbi.nlm.nih.gov/26227301/)\]
 
+### Editorials and Invited Commentary
+
+1.  **Morada AO**, Akateh C, Amini N. Synthesizing a fragmented evidence base in hepatocellular carcinoma: the role of network meta-analysis. *J Gastrointest Oncol*. 2026. doi: 10.21037/jgo-2026-1082. Published online December 1, 2026. \[[Full Text](https://jgo.amegroups.com/article/view/129910/html)\] \[[DOI](https://doi.org/10.21037/jgo-2026-1082)\] \[[PDF](./publications/2026-jgo-hcc-nma-editorial.pdf)\]
+
 ### Published Abstracts
 
 1.  Marica S, Dearborn M, Wilson MJ, Satchell E, Bashiri A, Senapathi S, **Morada AO**, Hussain A, Sampson L. Comparison of Bovine Carotid Artery Grafts versus ePTFE Grafts for Dialysis Access in a Rural Population. *J Vasc Surg*. 2025;81(6):e17-e18. doi: 10.1016/j.jvs.2025.03.075. \[[PDF](./publications/2025-jvs-dialysis-access-abstract.pdf)\]

@@ -273,7 +273,7 @@ hr {
 </div>
 
 <p style="text-align: center; color: var(--text-dark); font-size: 0.9em; margin-top: 10px;">
-  <em>Last Updated: September 2026</em><br>
+  <em>Last Updated: December 2026</em><br>
   <a href="cv.html">View Full CV</a> • <a href="cv-downloads/">Download CV Files</a>
 </p>
 
@@ -282,6 +282,7 @@ hr {
 ## Recent Updates
 
 <ul class="updates-list">
+  <li><strong>December 2026:</strong> Invited editorial published online in the <em>Journal of Gastrointestinal Oncology</em>: "Synthesizing a fragmented evidence base in hepatocellular carcinoma: the role of network meta-analysis" (doi: 10.21037/jgo-2026-1082).</li>
   <li><strong>October 2026:</strong> Submitted the revised Sub-Internship evaluation manuscript to <em>Global Surgical Education</em>, and an abstract of the work to the ACS Pennsylvania Commonwealth Chapter 2026 competition.</li>
   <li><strong>October 2026:</strong> Co-authored two robotic surgery video abstracts submitted to the SSO 2027 and AHPBA 2027 Annual Meetings (decisions pending).</li>
   <li><strong>September 2026:</strong> Received Certificate of Appointment from <em>HepatoBiliary Surgery and Nutrition</em> (AME Publishing) for peer review of manuscript #HBSN-2026-0691.</li>
@@ -343,6 +344,9 @@ From computational genomics at Geisinger's DiscovEHR to clinical research at Ced
 ## Selected Publications
 
 <ol class="publication-list">
+<li>
+<strong>Morada AO</strong>, Akateh C, Amini N. Synthesizing a fragmented evidence base in hepatocellular carcinoma: the role of network meta-analysis. <em>J Gastrointest Oncol</em>. 2026 (editorial). <a href="https://doi.org/10.21037/jgo-2026-1082">Full Text</a> | <a href="publications/2026-jgo-hcc-nma-editorial.pdf">PDF</a>
+</li>
 <li>
 <strong>Morada AO</strong>, Chen CK, Akateh C, Marvin MR, Kotru A. Hepatocellular Carcinoma Metastasis to Salivary Glands: A Systematic Review of Diagnostic Challenges and Survival Outcomes. <em>J Gastrointest Oncol</em>. 2026. <a href="https://doi.org/10.21037/jgo-2026-1-0015">Full Text</a> | <a href="publications/2026-jgo-hcc-salivary-glands.pdf">PDF</a>
 </li>
