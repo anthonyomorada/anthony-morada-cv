@@ -345,7 +345,7 @@ From computational genomics at Geisinger's DiscovEHR to clinical research at Ced
 
 <ol class="publication-list">
 <li>
-<strong>Morada AO</strong>, Akateh C, Amini N. Synthesizing a fragmented evidence base in hepatocellular carcinoma: the role of network meta-analysis. <em>J Gastrointest Oncol</em>. 2026 (editorial). <a href="https://doi.org/10.21037/jgo-2026-1082">Full Text</a> | <a href="publications/2026-jgo-hcc-nma-editorial.pdf">PDF</a>
+<strong>Morada AO</strong>, Akateh C, Amini N. Synthesizing a fragmented evidence base in hepatocellular carcinoma: the role of network meta-analysis. <em>J Gastrointest Oncol</em>. 2026 (Editorial). <a href="https://doi.org/10.21037/jgo-2026-1082">Full Text</a> | <a href="publications/2026-jgo-hcc-nma-editorial.pdf">PDF</a>
 </li>
 <li>
 <strong>Morada AO</strong>, Chen CK, Akateh C, Marvin MR, Kotru A. Hepatocellular Carcinoma Metastasis to Salivary Glands: A Systematic Review of Diagnostic Challenges and Survival Outcomes. <em>J Gastrointest Oncol</em>. 2026. <a href="https://doi.org/10.21037/jgo-2026-1-0015">Full Text</a> | <a href="publications/2026-jgo-hcc-salivary-glands.pdf">PDF</a>
