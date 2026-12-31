@@ -88,7 +88,7 @@ General Surgery Resident (PGY-5) at Geisinger Northeast with research experience
 
 ### Peer-Reviewed Articles
 
-1.  **Morada AO**, Akateh C, Amini N. Synthesizing a fragmented evidence base in hepatocellular carcinoma: the role of network meta-analysis. *J Gastrointest Oncol*. 2026 (Editorial). doi: 10.21037/jgo-2026-1082. Published online December 1, 2026. \[[Full Text](https://jgo.amegroups.com/article/view/129910/html)\] \[[DOI](https://doi.org/10.21037/jgo-2026-1082)\] \[[PDF](./publications/2026-jgo-hcc-nma-editorial.pdf)\]
+1.  **Morada AO**, Akateh C, Amini N. Synthesizing a fragmented evidence base in hepatocellular carcinoma: the role of network meta-analysis. *J Gastrointest Oncol*. 2026;17(6):409 (Editorial). doi: 10.21037/jgo-2026-1082. \[[Full Text](https://jgo.amegroups.com/article/view/129910/html)\] \[[DOI](https://doi.org/10.21037/jgo-2026-1082)\] \[[PDF](./publications/2026-jgo-hcc-nma-editorial.pdf)\]
 
 2.  **Morada AO**, Chen CK, Akateh C, Marvin MR, Kotru A. Hepatocellular Carcinoma Metastasis to Salivary Glands: A Systematic Review of Diagnostic Challenges and Survival Outcomes. *J Gastrointest Oncol*. 2026;17(3):175. doi: 10.21037/jgo-2026-1-0015. \[[Full Text](https://jgo.amegroups.org/article/view/117939/html)\] \[[DOI](https://doi.org/10.21037/jgo-2026-1-0015)\] \[[PDF](./publications/jgo-17-03-175.pdf)\]
 
